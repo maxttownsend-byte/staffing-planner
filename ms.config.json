@@ -1,0 +1,39 @@
+{
+  "appDisplayName": "Staffing Planner",
+  "appId": "b547c80e-782e-ac2d-12df-25ca77f568ad",
+  "buildEntryPoint": "index.html",
+  "buildPath": "dist",
+  "connectionReferences": {
+    "445d1923-809a-3c8a-c860-6c1007488000": {
+      "dataSets": {
+        "https://contoso.sharepoint.com/sites/PowerApps": {
+          "dataSources": {
+            "list2_engineers": {
+              "tableName": "List 2 - Engineers"
+            },
+            "list3_bookings": {
+              "tableName": "List 3 - Bookings"
+            },
+            "lists_projects": {
+              "tableName": "Lists - Projects"
+            },
+            "projectdays": {
+              "tableName": "Project Days"
+            }
+          }
+        }
+      },
+      "dataSources": [
+        "list2_engineers",
+        "lists_projects",
+        "projectdays",
+        "list3_bookings"
+      ],
+      "displayName": "SharePoint",
+      "id": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline"
+    }
+  },
+  "environmentId": "3aac69e1-4c09-2173-bd61-7903d5a83af6",
+  "repositoryId": "caa42057-291b-0d54-317f-81efc0184f26",
+  "version": "0.0"
+}
